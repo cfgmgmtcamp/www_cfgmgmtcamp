@@ -167,7 +167,6 @@ Make some friends and have dinner or meet for drinks. Some of the conference fav
  * Gruut brewery, especially if you’ve never tried gruut
  * Comic Sans pinball arcade
  * World's End comics, games, and bar. A delightful space to meet up with friends.
- * Amadeus rib house. Note that there are two, make sure you know which one you’re meeting at!
  * [Lots and lots more](https://visit.gent.be/en/eat-drink)!
 
 # The fringe workshops
