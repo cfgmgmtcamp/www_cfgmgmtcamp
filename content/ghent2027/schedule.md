@@ -1,11 +1,11 @@
 ---
 title: "Schedule"
-date: 2025-01-02
+date: 2026-12-16
 type: registration
 draft: false
 ---
 
-<strong>Have a look at our schedule</strong>
+<strong>Have a look at our <i>DRAFT</i> schedule</strong>
 
 <br>
 
